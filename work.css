@@ -1,0 +1,66 @@
+
+/* Portfolio Section */
+
+
+.portfolio-section {
+  padding: 80px 0;
+ background-color: #f3efef;
+  text-align: center;
+}
+
+.portfolio-section .section-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.portfolio-section .section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.5s ease;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  color: #fff;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
